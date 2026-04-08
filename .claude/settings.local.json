@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(ls C:/Users/HP/Desktop/LocaDz/*.png)",
+      "Bash(node \"C:\\\\Program Files\\\\nodejs\\\\node_modules\\\\npm\\\\bin\\\\npm-cli.js\" install @capacitor/core @capacitor/cli @capacitor/android)",
+      "Bash(node \"C:\\\\Program Files\\\\nodejs\\\\node_modules\\\\npm\\\\bin\\\\npm-cli.js\" run build)",
+      "Bash(node \"C:\\\\Program Files\\\\nodejs\\\\node_modules\\\\npm\\\\bin\\\\npx-cli.js\" cap add android)",
+      "Bash(node \"C:\\\\Program Files\\\\nodejs\\\\node_modules\\\\npm\\\\bin\\\\npx-cli.js\" cap sync android)",
+      "Bash(cmd.exe /c \"set ANDROID_HOME=%LOCALAPPDATA%\\\\Android\\\\Sdk && gradlew.bat assembleDebug 2>&1\")",
+      "Bash(cmd.exe /c \"gradlew.bat assembleDebug --stacktrace 2>&1\")",
+      "Bash(cmd.exe /c \"gradlew.bat assembleDebug > C:/Users/HP/Desktop/gradle_build.log 2>&1; echo EXIT_CODE=%ERRORLEVEL%\")",
+      "Bash(cmd.exe /c \"gradlew.bat assembleDebug\")",
+      "Bash(echo \"exit: $?\")",
+      "Read(//usr/bin/**)",
+      "Bash(java -version)",
+      "Bash(export ANDROID_HOME=\"/c/Users/HP/AppData/Local/Android/Sdk\")",
+      "Bash(export PATH=\"$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools:$PATH\")",
+      "Bash(bash gradlew:*)",
+      "Bash(curl -L --max-time 30 -o /tmp/gradle-test.zip \"https://services.gradle.org/distributions/gradle-8.13.0-bin.zip\" -w \"%{http_code}\" --head)",
+      "Read(//c/Users/HP/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib//**)",
+      "Read(//c/Users/HP/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm//**)",
+      "Read(//c/Users/HP/.gradle/caches/**)",
+      "Read(//c/Program Files/Android/Android Studio/**)",
+      "mcp__e3fab9d3-bf90-4dbe-a1a8-978ba200455a__deploy_to_vercel",
+      "Bash(node \"C:\\\\Program Files\\\\nodejs\\\\node_modules\\\\npm\\\\bin\\\\npx-cli.js\" vercel --version)",
+      "Bash(node \"C:\\\\Program Files\\\\nodejs\\\\node_modules\\\\npm\\\\bin\\\\npm-cli.js\" install -g vercel)",
+      "Bash(vercel --version)",
+      "Bash(vercel deploy:*)"
+    ]
+  }
+}

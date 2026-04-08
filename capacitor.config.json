@@ -1,0 +1,8 @@
+{
+  "appId": "dz.locadz.app",
+  "appName": "LocaDz",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LocaDz</string>
+    <string name="title_activity_main">LocaDz</string>
+    <string name="package_name">dz.locadz.app</string>
+    <string name="custom_url_scheme">dz.locadz.app</string>
+</resources>
